@@ -10,3 +10,9 @@ Also, the Newton Raphson method for systems is used to solve a non linear system
 
 Notebook can be found under "code" on github or using the following link:
 https://colab.research.google.com/drive/1ZvlsY-h70o-9dpLCmIWv_hhpt9Vim5q
+
+This project contains another three numerical methods projects:
+https://colab.research.google.com/drive/1NBB5E91NXw6clRF4lTBRqzYJsl6t-3xN
+https://colab.research.google.com/drive/1oLQLzKt0SKAK2Y2eNBoqJ__MmH_YW8mO
+https://colab.research.google.com/drive/1avXjRJKWMPprAU0yIlbFz0ciyj8KBNAt
+
